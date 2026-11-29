@@ -31,10 +31,28 @@ window.SITE = {
   ],
   "education": [
     {
-      "logo": "",
-      "title": "https://kpfu.ru/student/KBIbadullaev",
+      "logo": "Boshlang'ich ta'lim",
+      "title": "22-sonli umumiy o'rta ta'lim maktabi",
       "sub": "",
-      "years": ""
+      "years": "2011-2015"
+    },
+    {
+      "logo": "Yuqori maktab",
+      "title": "13-sonli DIMI(ixtisoslashtirilgan maktab internati)",
+      "sub": "",
+      "years": "2015-2022"
+    },
+    {
+      "logo": "Bakalavr",
+      "title": "NDPI(Nukus Davlat Pedagogika Instituti)",
+      "sub": "",
+      "years": "2022-2026"
+    },
+    {
+      "logo": "Magistratura",
+      "title": "КФУ (Казанский Федеральный Университет)",
+      "sub": "https://kpfu.ru/student/KBIbadullaev",
+      "years": "2026-"
     },
     {
       "logo": "",
