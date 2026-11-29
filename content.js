@@ -29,7 +29,20 @@ window.SITE = {
       "url": "https://github.com/kamron1306-dotcom"
     }
   ],
-  "education": [],
+  "education": [
+    {
+      "logo": "",
+      "title": "https://kpfu.ru/student/KBIbadullaev",
+      "sub": "",
+      "years": ""
+    },
+    {
+      "logo": "",
+      "title": "",
+      "sub": "",
+      "years": ""
+    }
+  ],
   "experience": [],
   "stats": [],
   "projects": [],
