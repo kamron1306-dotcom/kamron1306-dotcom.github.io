@@ -112,21 +112,12 @@ window.SITE = {
   "tech": [],
   "tracks": [
     {
-      "t": "Havoga tarqalgan nafas",
-      "a": "",
+      "t": "Tourner Dans Le Vide",
+      "a": "Indila",
       "d": 215,
       "c": [
         "#35d0ba",
         "#1b3a9e"
-      ]
-    },
-    {
-      "t": "Dararira",
-      "a": "",
-      "d": 231,
-      "c": [
-        "#ffd166",
-        "#e63946"
       ]
     }
   ],
