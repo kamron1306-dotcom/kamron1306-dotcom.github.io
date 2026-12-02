@@ -3,7 +3,7 @@ window.SITE = {
   "nameLatin": "Kamronbek Ibadullayev",
   "brand": "cama",
   "email": "kbibadullaev@kpfu.ru",
-  "photo": "",
+  "photo": "assets/img-mx5z67mf.jpg",
   "roles": [
     "Портфолио"
   ],
@@ -19,7 +19,7 @@ window.SITE = {
     {
       "id": "send",
       "name": "Telegram",
-      "handle": "@ibkama",
+      "handle": "",
       "url": "https://t.me/ibkama"
     },
     {
@@ -67,10 +67,46 @@ window.SITE = {
   "certs": [],
   "awards": [
     {
-      "t": "",
+      "t": "NMO - schools",
+      "by": "National Math Olympiad",
+      "y": "2021",
+      "image": "assets/img-mx5zoasj.jpg"
+    },
+    {
+      "t": "Novosibirsk IMO",
+      "by": "(individual)",
+      "y": "2022",
+      "image": "assets/img-mx5z8yzc.jpg"
+    },
+    {
+      "t": "Novosibirsk IMO",
+      "by": "(group)",
+      "y": "2022",
+      "image": "assets/img-mx5zse7q.jpg"
+    },
+    {
+      "t": "\"AKHIMO\"",
+      "by": "Al-Kharezmiy International Math Olympiad",
+      "y": "2023",
+      "image": "assets/img-mx5zijky.jpg"
+    },
+    {
+      "t": "MO in NDPI",
       "by": "",
-      "y": "",
-      "image": ""
+      "y": "2025",
+      "image": "assets/img-mx5ze033.jpg"
+    },
+    {
+      "t": "\"Bilim ring\" intellectual",
+      "by": "",
+      "y": "2024",
+      "image": "assets/img-mx5zghow.jpg"
+    },
+    {
+      "t": "Year-end (2025)",
+      "by": "Most Knowledgeable Student of the Year",
+      "y": "2025",
+      "image": "assets/img-mx600cem.jpg"
     }
   ],
   "tech": [],
