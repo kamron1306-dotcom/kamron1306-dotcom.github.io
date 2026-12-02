@@ -27,6 +27,12 @@ window.SITE = {
       "name": "GitHub",
       "handle": "",
       "url": "https://github.com/kamron1306-dotcom"
+    },
+    {
+      "id": "link",
+      "name": "in KPFU",
+      "handle": "",
+      "url": "https://kpfu.ru/student/KBIbadullaev"
     }
   ],
   "education": [
@@ -51,14 +57,8 @@ window.SITE = {
     {
       "logo": "",
       "title": "КФУ (Казанский Федеральный Университет)",
-      "sub": "https://kpfu.ru/student/KBIbadullaev",
-      "years": "2026-"
-    },
-    {
-      "logo": "",
-      "title": "",
       "sub": "",
-      "years": ""
+      "years": "2026-"
     }
   ],
   "experience": [],
