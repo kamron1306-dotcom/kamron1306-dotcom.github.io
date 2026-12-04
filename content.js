@@ -68,8 +68,11 @@ window.SITE = {
       "id": "p-mx8rxzni",
       "kind": "dash",
       "title": "",
-      "desc": "The back cover of my first book. This autobiography was written by the author’s friends.",
-      "tech": [],
+      "desc": "The back cover of my first book. This autobiography was written by the author’s friends.\n(2025)",
+      "tech": [
+        "iSpring",
+        "HTML"
+      ],
       "image": "assets/img-mx8s686r.jpg"
     }
   ],
