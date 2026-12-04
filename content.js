@@ -70,7 +70,7 @@ window.SITE = {
       "title": "",
       "desc": "The back cover of my first book. This autobiography was written by the author’s friends.",
       "tech": [],
-      "image": "assets/img-mx8s0c4n.jpg"
+      "image": "assets/img-mx8s686r.jpg"
     }
   ],
   "certs": [],
