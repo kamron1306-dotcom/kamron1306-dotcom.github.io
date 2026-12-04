@@ -63,7 +63,16 @@ window.SITE = {
   ],
   "experience": [],
   "stats": [],
-  "projects": [],
+  "projects": [
+    {
+      "id": "p-mx8rxzni",
+      "kind": "dash",
+      "title": "",
+      "desc": "The back cover of my first book. This autobiography was written by the author’s friends.",
+      "tech": [],
+      "image": "assets/img-mx8s0c4n.jpg"
+    }
+  ],
   "certs": [],
   "awards": [
     {
